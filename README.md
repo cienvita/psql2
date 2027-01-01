@@ -1,5 +1,9 @@
 # psql2
 
+> **Experimental.** This project is an experiment. Do not rely on it in
+> production or for any other work that matters: it may have serious bugs
+> and can change in incompatible ways at any time.
+
 An attempt to make a psql client with tab completions.
 
 Early work in progress. A REPL shell: a `#` prompt with tab completion
